@@ -1,0 +1,5 @@
+word = "яблоко"
+block = word[1:5]
+oko = word[3:6]
+print(block)
+print(oko)
