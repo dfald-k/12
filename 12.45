@@ -1,0 +1,4 @@
+symbol = input("символ: ")
+n = int(input("количество символов: "))
+s = symbol*n
+print(s)
