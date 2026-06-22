@@ -1,0 +1,7 @@
+sentence = input("предложение: ")
+words = sentence.split()
+if len(words) >= 3:
+    last_two = words[-2], words[-1]
+    print("два последних слова:", last_two[0], last_two[1])
+else:
+    print("в предложении должно быть не менее трех слов.")
