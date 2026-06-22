@@ -1,0 +1,8 @@
+word = list("курсор")
+word[0] = "т"
+word[1] = "а"
+word[2] = "н"
+word[3] = "ц"
+word[4] = "о"
+word[5] = "р"
+print("".join(word))
