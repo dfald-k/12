@@ -1,0 +1,6 @@
+word1 = "муха"
+word2 = "слон"
+result = list(word1)
+for i in range(len(word1)):
+    result[i] = word2[i]
+    print("".join(result))
