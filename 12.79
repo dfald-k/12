@@ -1,0 +1,6 @@
+sentence = input("предложение: ")
+words = sentence.split()
+first_six_words = []
+for i in range(6):
+    first_six_words.append(words[i])
+print("первые 6 слов:", ' '.join(first_six_words))
